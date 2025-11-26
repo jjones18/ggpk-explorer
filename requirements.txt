@@ -1,0 +1,14 @@
+# GGPK Explorer Dependencies
+
+# CLI interface
+click>=8.1.0
+
+# Progress bars for large file operations
+tqdm>=4.66.0
+
+# Rich terminal output
+rich>=13.7.0
+
+# Data analysis (optional, for stats)
+# pandas>=2.0.0
+

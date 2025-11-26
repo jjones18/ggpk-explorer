@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific - large generated files
+ggpk_structure.json
+*.hideout
+downloaded_hideouts/
+
+# OS
+.DS_Store
+Thumbs.db
+
